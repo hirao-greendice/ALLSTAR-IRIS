@@ -1,0 +1,195 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Yu Gothic', 'YuGothic',
+    'Hiragino Kaku Gothic ProN', sans-serif;
+  color: #181818;
+  background: #eeeeec;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  font: inherit;
+}
+
+main {
+  width: min(100%, 640px);
+  min-height: 100vh;
+  margin: 0 auto;
+  background: #ffffff;
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 40px 24px;
+  border-bottom: 1px solid #dedede;
+  text-align: center;
+}
+
+.hero__label {
+  margin: 0 0 18px;
+  color: #666666;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(2.15rem, 10vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.scroll-guide {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  margin: 0;
+  color: #8a8a8a;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  transform: translateX(-50%);
+}
+
+.scroll-guide::after {
+  display: block;
+  width: 1px;
+  height: 22px;
+  margin: 9px auto 0;
+  background: #aaaaaa;
+  content: '';
+}
+
+.guide {
+  padding: 72px clamp(24px, 8vw, 56px) 88px;
+}
+
+.guide h2 {
+  margin: 0 0 42px;
+  font-size: 1.6rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.guide > p {
+  margin: 0;
+  color: #444444;
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.guide__intro {
+  margin-bottom: 24px !important;
+  color: #181818 !important;
+  font-size: 1.05rem !important;
+  font-weight: 600;
+}
+
+.how-to-play {
+  margin: 52px 0;
+  padding: 28px 0;
+  border-top: 1px solid #d8d8d8;
+  border-bottom: 1px solid #d8d8d8;
+}
+
+.how-to-play h3 {
+  margin: 0 0 20px;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.how-to-play p {
+  margin: 0;
+  color: #555555;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.how-to-play p + p {
+  margin-top: 6px;
+}
+
+.guide__ready {
+  text-align: center;
+}
+
+.start-button {
+  display: block;
+  width: 100%;
+  margin-top: 28px;
+  padding: 18px 24px;
+  border: 1px solid #181818;
+  border-radius: 2px;
+  color: #ffffff;
+  background: #181818;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  transition: color 150ms ease, background-color 150ms ease;
+}
+
+.start-button:hover {
+  color: #181818;
+  background: #ffffff;
+}
+
+.start-button:focus-visible {
+  outline: 3px solid rgb(24 24 24 / 25%);
+  outline-offset: 3px;
+}
+
+.construction {
+  display: grid;
+  place-items: center;
+  padding: 40px 24px;
+  text-align: center;
+}
+
+.construction .site-name {
+  margin: 0 0 28px;
+  color: #777777;
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+}
+
+.construction h1 {
+  margin: 0 0 18px;
+  font-size: clamp(2.2rem, 10vw, 3.2rem);
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.construction div > p:last-child {
+  margin: 0;
+  color: #555555;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 420px) {
+  .guide {
+    padding-top: 60px;
+    padding-bottom: 72px;
+  }
+
+  .guide h2 {
+    margin-bottom: 34px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .start-button {
+    transition: none;
+  }
+}
